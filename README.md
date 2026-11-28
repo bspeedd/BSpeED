@@ -1,6 +1,6 @@
 Full-Stack Dev | CS Student & MC Plugins.
 
-<h2 align="left">Hi ! My name is Basem </h2>
+<h2 align="left">Hi ! My name is T-ray </h2>
 
 ###
 
